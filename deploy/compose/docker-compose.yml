@@ -24,7 +24,7 @@ x-after-init: &after-init
 
 services:
   postgres:
-    image: postgres:16
+    image: postgres:19
     # Durability is non-negotiable (CLAUDE.md). These are the defaults, pinned explicitly.
     command: ["postgres", "-c", "synchronous_commit=on", "-c", "fsync=on"]
     healthcheck:
