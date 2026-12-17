@@ -8,7 +8,7 @@
 # Cross-compiles on the build machine's native platform (pure Go, CGO off),
 # so a multi-arch build does not run the compiler under emulation.
 
-FROM --platform=$BUILDPLATFORM golang:1.27.4-trixie AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.5-trixie AS build
 ARG TARGETOS TARGETARCH
 WORKDIR /src
 COPY go.mod go.sum ./
